@@ -41,7 +41,7 @@ pip install -r requirements.txt
 1. Clone the repository to your local machine:
 
 ```shell
-git clone https://github.com/lorenzoelia/autoscout24_scraping.git
+git clone https://github.com/smile101603s/autoscout24_scraping.git
 ```
 
 2. Navigate to the project directory:
